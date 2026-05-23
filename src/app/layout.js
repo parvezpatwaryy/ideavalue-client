@@ -1,24 +1,28 @@
 import "./globals.css";
 
-import Navbar from "@/components/shared/Navbar";
-import Footer from "@/components/shared/Footer";
+import AuthProvider
+from "@/providers/AuthProvider";
 
 export default function RootLayout({
-  children,
+ children,
 }) {
-  return (
-    <html>
 
-      <body>
+return (
 
-        <Navbar />
+<html>
 
-        {children}
+<body>
 
-        <Footer />
+<AuthProvider>
 
-      </body>
+{children}
 
-    </html>
-  );
+</AuthProvider>
+
+</body>
+
+</html>
+
+);
+
 }
